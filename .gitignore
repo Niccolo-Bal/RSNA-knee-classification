@@ -1,0 +1,27 @@
+# Credentials
+kaggle.json
+.kaggle/
+.env
+
+# Competition data and anything derived from it
+data/
+outputs/
+*.dcm
+*.csv
+*.parquet
+*.npy
+*.npz
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.whl
+
+# Python and LaTeX clutter
+__pycache__/
+.ipynb_checkpoints/
+*.aux
+*.log
+*.out
