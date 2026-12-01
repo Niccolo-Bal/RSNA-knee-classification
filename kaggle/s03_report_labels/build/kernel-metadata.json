@@ -1,0 +1,18 @@
+{
+  "id": "sirkiwi/rsna-knee-s03-report-labels",
+  "title": "RSNA Knee S03 Report Labels",
+  "code_file": "rsna-knee-s03-report-labels.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [
+    "rsna-knee-abnormality-detection"
+  ],
+  "kernel_sources": [
+    "sirkiwi/rsna-knee-s01-metadata"
+  ],
+  "model_sources": []
+}

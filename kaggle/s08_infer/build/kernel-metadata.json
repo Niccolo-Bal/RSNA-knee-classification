@@ -1,0 +1,22 @@
+{
+  "id": "sirkiwi/rsna-knee-s08-infer",
+  "title": "RSNA Knee S08 Infer",
+  "code_file": "rsna-knee-s08-infer.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "sirkiwi/rsna-knee-stage-a"
+  ],
+  "competition_sources": [
+    "rsna-knee-abnormality-detection"
+  ],
+  "kernel_sources": [
+    "sirkiwi/rsna-knee-s04-laterality",
+    "sirkiwi/rsna-knee-s07-wheels",
+    "sirkiwi/rsna-knee-s09-stage-b"
+  ],
+  "model_sources": []
+}

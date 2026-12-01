@@ -1,0 +1,31 @@
+{
+  "id": "sirkiwi/rsna-knee-s06-stage-a",
+  "title": "RSNA Knee S06 Stage A",
+  "code_file": "rsna-knee-s06-stage-a.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [
+    "sirkiwi/rsna-knee-report-labels-claude"
+  ],
+  "competition_sources": [
+    "rsna-knee-abnormality-detection"
+  ],
+  "kernel_sources": [
+    "sirkiwi/rsna-knee-s01-metadata",
+    "sirkiwi/rsna-knee-s02-baseline-train",
+    "sirkiwi/rsna-knee-s05-embed-p0",
+    "sirkiwi/rsna-knee-s05-embed-p1",
+    "sirkiwi/rsna-knee-s05-embed-p2",
+    "sirkiwi/rsna-knee-s05-embed-p3",
+    "sirkiwi/rsna-knee-s05-embed-p4",
+    "sirkiwi/rsna-knee-s05-embed-p5",
+    "sirkiwi/rsna-knee-s05-embed-p6",
+    "sirkiwi/rsna-knee-s05-embed-p7",
+    "sirkiwi/rsna-knee-s05-embed-p8",
+    "sirkiwi/rsna-knee-s05-embed-p9"
+  ],
+  "model_sources": []
+}

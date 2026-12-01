@@ -1,0 +1,20 @@
+{
+  "id": "sirkiwi/rsna-knee-s09-stage-b-r512",
+  "title": "RSNA Knee S09 Stage B R512",
+  "code_file": "rsna-knee-s09-stage-b-r512.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "sirkiwi/rsna-knee-report-labels-claude"
+  ],
+  "competition_sources": [
+    "rsna-knee-abnormality-detection"
+  ],
+  "kernel_sources": [
+    "sirkiwi/rsna-knee-s04-laterality"
+  ],
+  "model_sources": []
+}

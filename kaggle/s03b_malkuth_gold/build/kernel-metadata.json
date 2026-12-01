@@ -1,0 +1,16 @@
+{
+  "id": "sirkiwi/rsna-knee-s03b-malkuth-gold",
+  "title": "RSNA Knee S03b Malkuth Gold",
+  "code_file": "rsna-knee-s03b-malkuth-gold.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [
+    "rsna-knee-abnormality-detection"
+  ],
+  "kernel_sources": [],
+  "model_sources": []
+}

@@ -1,0 +1,16 @@
+{
+  "id": "sirkiwi/rsna-knee-s07-wheels",
+  "title": "RSNA Knee S07 Wheels",
+  "code_file": "rsna-knee-s07-wheels.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [
+    "rsna-knee-abnormality-detection"
+  ],
+  "kernel_sources": [],
+  "model_sources": []
+}

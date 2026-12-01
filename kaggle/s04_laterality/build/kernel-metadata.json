@@ -1,0 +1,18 @@
+{
+  "id": "sirkiwi/rsna-knee-s04-laterality",
+  "title": "RSNA Knee S04 Laterality",
+  "code_file": "rsna-knee-s04-laterality.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [
+    "rsna-knee-abnormality-detection"
+  ],
+  "kernel_sources": [
+    "sirkiwi/rsna-knee-s01-metadata"
+  ],
+  "model_sources": []
+}

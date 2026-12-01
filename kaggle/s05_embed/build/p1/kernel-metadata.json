@@ -1,0 +1,18 @@
+{
+  "id": "sirkiwi/rsna-knee-s05-embed-p1",
+  "title": "RSNA Knee S05 Embed P1",
+  "code_file": "rsna-knee-s05-embed-p1.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [
+    "rsna-knee-abnormality-detection"
+  ],
+  "kernel_sources": [
+    "sirkiwi/rsna-knee-s04-laterality"
+  ],
+  "model_sources": []
+}
